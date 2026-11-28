@@ -4,7 +4,7 @@ import {Link, useLocation, useNavigate} from "react-router-dom";
 import {useState} from "react";
 
 
-function Password () {
+function PasswordGoogle () {
     const [visible, setVisible] = useState(false);
     const [password, setPassword] = useState("");
     const navigate = useNavigate();
@@ -82,4 +82,4 @@ function Password () {
     )
 }
 
-export default Password
+export default PasswordGoogle

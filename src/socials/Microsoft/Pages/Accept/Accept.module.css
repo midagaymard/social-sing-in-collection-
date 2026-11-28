@@ -1,0 +1,106 @@
+.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.microsoft {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 440px;
+    font-family: "Roboto", sans-serif;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+    gap: 16px;
+    box-shadow: 0 4px 8px -1px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    text-wrap: wrap;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.accept {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+
+    div > a {
+        font-size: 14px;
+        font-weight: 400;
+        color: #0067B8;
+    }
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    width: 120px;
+    background-color: #0067B8;
+    color: #fff;
+    font-weight: 700;
+    font-size: 12px;
+    border: none;
+}
+
+.prev {
+    display: flex;
+    gap: 4px;
+    font-size: 14px;
+    color: black;
+    font-weight: 400;
+}
+
+.confirm {
+    display: flex;
+    gap: 8px;
+}
+
+.subtitle {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.description {
+    width: 100%;
+    font-size: 12px;
+}
+
+.bold {
+    font-weight: 600;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px;
+}
+
+.link-alt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    width: 120px;
+    font-weight: 700;
+    font-size: 12px;
+    border: none;
+    color: black;
+    background-color: #CCCCCC;
+}
+
+.email {
+    font-size: 14px;
+    font-weight: 400;
+}

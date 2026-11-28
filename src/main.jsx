@@ -5,7 +5,10 @@ import './index.css'
 import App from "./App.jsx";
 import Google from "./socials/Google/Google.jsx";
 import SignIn from "./socials/Google/Pages/SingIn/SignIn.jsx";
-import Password from "./socials/Google/Pages/Password/Password.jsx";
+import PasswordGoogle from "./socials/Google/Pages/Password/PasswordGoogle.jsx";
+import Microsoft from "./socials/Microsoft/Microsoft.jsx";
+import PasswordMicrosoft from "./socials/Microsoft/Pages/Password/PasswordMicrosoft.jsx";
+import AcceptMicrosoft from "./socials/Microsoft/Pages/Accept/AcceptMicrosoft.jsx";
 
 const router = createBrowserRouter([
     {
@@ -22,7 +25,19 @@ const router = createBrowserRouter([
     },
     {
         path: "/google/auth/password",
-        element: <Password />,
+        element: <PasswordGoogle />,
+    },
+    {
+        path: "/microsoft/auth/",
+        element: <Microsoft />,
+    },
+    {
+        path: "/microsoft/auth/password",
+        element: <PasswordMicrosoft />,
+    },
+    {
+        path: "/microsoft/auth/accept",
+        element: <AcceptMicrosoft />,
     },
     {
         path: "*",
