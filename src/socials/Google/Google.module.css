@@ -1,0 +1,34 @@
+.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background-color: #F0F4F9;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.accounts {
+    display: flex;
+    flex-direction: column;
+}
+
+.account {
+    color: #202124;
+    display: flex;
+    border-bottom: 1px solid #DADCE0;
+    padding: 14px 4px;
+    gap: 12px;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.text {
+    max-width: 424px;
+    font-size: 14px;
+}

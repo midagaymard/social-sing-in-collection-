@@ -1,0 +1,27 @@
+.account {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    color: #202124;
+    border-bottom: 1px solid #DADCE0;
+    width: 100%;
+    min-width: 422px;
+    padding-block: 12px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.name {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.email {
+    font-weight: 400;
+    font-size: 14px;
+}
+

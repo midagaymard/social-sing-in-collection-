@@ -1,0 +1,12 @@
+.list-item {
+    display: flex;
+    gap: 8px;
+    border: 1px solid #1E24323B;
+    border-radius: 12px;
+    min-width: 360px;
+    padding: 8px 22px;
+}
+
+.list-item:hover {
+    background-color: #4155853b;
+}
