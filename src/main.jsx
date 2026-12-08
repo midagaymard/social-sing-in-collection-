@@ -9,6 +9,7 @@ import PasswordGoogle from "./socials/Google/Pages/Password/PasswordGoogle.jsx";
 import Microsoft from "./socials/Microsoft/Microsoft.jsx";
 import PasswordMicrosoft from "./socials/Microsoft/Pages/Password/PasswordMicrosoft.jsx";
 import AcceptMicrosoft from "./socials/Microsoft/Pages/Accept/AcceptMicrosoft.jsx";
+import Linkedin from "./socials/Linkedin/Linkedin.jsx";
 
 const router = createBrowserRouter([
     {
@@ -38,6 +39,10 @@ const router = createBrowserRouter([
     {
         path: "/microsoft/auth/accept",
         element: <AcceptMicrosoft />,
+    },
+    {
+        path: "/linkedin/auth/",
+        element: <Linkedin />,
     },
     {
         path: "*",

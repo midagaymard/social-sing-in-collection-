@@ -1,0 +1,103 @@
+.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    font-family: "Roboto", sans-serif;
+}
+
+.linkedin {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+}
+
+.title-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.title {
+    font-weight: 600;
+    font-size: 28px;
+}
+
+.text {
+    color: #737373;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    gap: 24px;
+}
+
+.inputs-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 400px;
+
+    input {
+        height: 56px;
+        border: 1px solid #1E24323B;
+        border-radius: 4px;
+        padding: 16px 10px;
+        color: #000;
+    }
+
+    input::placeholder {
+        color: #000;
+    }
+}
+
+.buttons-wrapper {
+    display: flex;
+    gap: 8px;
+}
+
+.cancel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #1569BF;
+    color: #1569BF;
+    width: 196px;
+    height: 52px;
+    padding: 8px 22px;
+    border-radius: 22px;
+}
+
+.sign-in {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1569BF;
+    border: 1px solid #1569BF;
+    color: #FFF;
+    width: 196px;
+    height: 52px;
+    padding: 8px 22px;
+    border-radius: 22px;
+}
+
+span {
+    font-weight: 400;
+}
+
+a {
+    color: #1569BF;
+    font-weight: 600;
+}
